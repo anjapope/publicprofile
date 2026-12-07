@@ -31,7 +31,7 @@ Welcome to my portfolio! Here you'll find a collection of projects and accomplis
 **Technologies Used:** Thematic analysis of semi-structured interviews with professional archaeologists.
 
 **Key Achievements:**
-- Work to be presented at ASIS&T 2025
+- Work was presented at ASIS&T 2025
 - Publishing coming soon!
 
 ---
