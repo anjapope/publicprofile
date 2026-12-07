@@ -55,9 +55,7 @@ Welcome to my portfolio! Here you'll find a collection of projects and accomplis
 
 ### Certifications
 
-- Indiana Library Classification Level 3
-- CITI Social and Behavioral Research Level 1
-- CITI Huamanities Research Level 1
+See [Certifications & Credentials]({{ '/cv/' | relative_url }}#certifications) on my CV.
 
 ## Skills Showcase
 

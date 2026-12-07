@@ -1,5 +1,5 @@
-{% assign labels = "Home|CV|Teaching|Research Interests|Portfolio|Engagements|ArchIvory|Mayday|Contact" | split: "|" %}
-{% assign paths = "/|/cv/|/teaching/|/research/|/portfolio/|/engagements/|/archivory/|/mayday/|/contact/" | split: "|" %}
+{% assign labels = "Home|CV|Teaching|Research Interests|Portfolio|Engagements|ArchIvory|Bessarion Systems|Contact" | split: "|" %}
+{% assign paths = "/|/cv/|/teaching/|/research/|/portfolio/|/engagements/|/archivory/|/bessarion/|/contact/" | split: "|" %}
 <ul>
   {% for path in paths %}
     <li><a href="{{ path | relative_url }}"{% if page.url == path %} aria-current="page"{% endif %}>{{ labels[forloop.index0] }}</a></li>

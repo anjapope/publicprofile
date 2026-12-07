@@ -26,7 +26,7 @@ I’m Andrew Pope, an information science PhD student and research analyst. My w
   <h2 id="projects-heading">Projects</h2>
   <div class="project-grid">
     <a href="{{ '/archivory/' | relative_url }}"><strong>ArchIvory</strong><span>Interdisciplinary research into the global ivory trade.</span></a>
-    <a href="{{ '/mayday/' | relative_url }}"><strong>Mayday</strong><span>Independent work on artificial intelligence and distributed intelligence.</span></a>
+    <a href="{{ '/bessarion/' | relative_url }}"><strong>Bessarion Systems</strong><span>Independent research, open-source intelligence, and digital infrastructure.</span></a>
   </div>
 </section>
 

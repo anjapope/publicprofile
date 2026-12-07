@@ -4,12 +4,12 @@
 
 :root {
   color-scheme: dark;
-  --ink: #111315;
-  --panel: #191d20;
-  --paper: #f1eee5;
-  --muted: #b7bfbd;
-  --rule: #41494b;
-  --signal: #c7f36a;
+  --ink: #182433;
+  --panel: #293B4D;
+  --paper: #FAF9F5;
+  --muted: #E9E5DB;
+  --rule: #E9E5DB66;
+  --signal: #D5C7A5;
   --mono: "IBM Plex Mono", monospace;
 }
 
@@ -65,13 +65,13 @@ th, td { padding: .5rem; border-bottom: 1px solid var(--rule); text-align: start
   position: relative;
   overflow: hidden;
   border: 1px solid var(--rule);
-  background: radial-gradient(ellipse at 65% 40%, #303e2e, var(--panel) 72%);
+  background: radial-gradient(ellipse at 65% 40%, var(--panel), var(--ink) 72%);
 }
 .field::before, .field::after {
   content: "";
   position: absolute;
   inset: -68%;
-  background: repeating-radial-gradient(ellipse at 50% 49%, transparent 0 14px, #c7f36a55 15px 16px, transparent 17px 23px);
+  background: repeating-radial-gradient(ellipse at 50% 49%, transparent 0 14px, #D5C7A555 15px 16px, transparent 17px 23px);
   transform: rotate(-29deg) scaleY(.47);
 }
 .field::after { transform: rotate(33deg) scaleY(.63); opacity: .48; }
