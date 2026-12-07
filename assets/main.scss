@@ -21,7 +21,7 @@ body {
   color: var(--paper);
   font: 1.075rem/1.65 "Instrument Sans", system-ui, sans-serif;
 }
-.wrapper { width: min(74rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.wrapper { width: calc(100% - 2.5rem); max-width: 74rem; margin-inline: auto; }
 a { color: var(--signal); text-underline-offset: .22em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--signal); outline-offset: 4px; }
@@ -44,7 +44,7 @@ h1, h2, h3, h4 {
   text-align: start;
   text-wrap: balance;
 }
-h1 { font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.25rem); margin: 0 0 1.35rem; }
+h1 { font-size: clamp(2.25rem, calc(1.8rem + 1.6vw), 3.25rem); margin: 0 0 1.35rem; }
 h1::after {
   content: "";
   display: block;
@@ -53,7 +53,7 @@ h1::after {
   margin-block-start: .65rem;
   background: var(--signal);
 }
-h2 { color: var(--signal); font-size: clamp(1.65rem, 1.45rem + .8vw, 2.15rem); }
+h2 { color: var(--signal); font-size: clamp(1.65rem, calc(1.45rem + .8vw), 2.15rem); }
 h3 { font-size: 1.4rem; }
 p { max-width: 67ch; }
 img { max-width: 100%; height: auto; }
@@ -74,7 +74,7 @@ th, td { padding: .5rem; border-bottom: 1px solid var(--rule); text-align: start
 .hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 2rem; align-items: stretch; border-bottom: 1px solid var(--rule); padding-bottom: clamp(2rem, 5vw, 4rem); }
 .hero-copy { align-self: center; }
 .hero h1 {
-  font-size: clamp(2.6rem, 2rem + 2.2vw, 4.25rem);
+  font-size: clamp(2.6rem, calc(2rem + 2.2vw), 4.25rem);
   font-style: italic;
 }
 .hero p { max-width: 34ch; color: var(--muted); font-size: clamp(1.08rem, 2vw, 1.4rem); }
