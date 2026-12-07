@@ -4,19 +4,27 @@ title: Research Interests
 permalink: /research/
 ---
 
-My research focuses on the intersection of modern historical theory, social informatics, and law. I am particularly interested in how new IT tools modify public historical understanding.
+My research draws on historical theory, social informatics, and law. I’m interested in how people use technology to interpret the past, develop knowledge together, and make sense of contemporary events.
 
 ### Generative AI and Historical Education
 
-The process of constructing history is vastly complicated and scholars have long debated the appropriate means by which to construct historical narratives and "truth". Modern historicism is already in flux, with debates between micro and macro historians, subjectivists, constructivists, and positivists as lively as ever. However, global trends toward nationalism and xenophobia are rising alongside the development of powerful new tools such as Generative AI. These new implements have the stunning potential to either empower users with new historical understanding, or to oppress them completely within a complex web of disinformation, propaganda, and inciteful rhetoric. My work seeks to understand the scope of use cases for Generative AI in empirical historicism and historical education practices and to define its mediating impacts on public engagement with historical materials and information. 
+I study how historians use generative AI in research and teaching, and how these tools shape the public’s engagement with historical sources. I’m interested in when they help people ask better questions or compare interpretations, and in how educators can teach students to recognize missing context, unsupported claims, and misleading narratives.
 
 ### Virtual Reality and Archaeology
 
-Virtual Reality (VR) is expanding in its capability, affordability, and overall reach. Its influence has already spread into the world of education, with a proliferation of virtual education options available at institutions such as museums and others focused on archaeology and cultural heritage. Sites that are remote, difficult to access, or ecologically fragile now overwhelmingly favor virtual options. Given the possibility of future use in primary school settings, it would be of great utility to study the affordances and limitations in cultural heritage settings. 
+I examine how museums and cultural heritage institutions use virtual reality to teach archaeology and make remote, fragile, or inaccessible sites easier to explore. I’m interested in what visitors learn from virtual reconstructions, how those reconstructions convey uncertainty, and what may be lost when a site is experienced through a simulation.
 
-### Constitutional legal Protections in Virtual Education Environments
+### Legal Protections in Virtual Education Environments
 
-There is great potential for an imminent embrace of virtual strategies for education. In virtual environments, students, teachers, and historical actors themselves would be represented by digital avatars. However, it is unclear what the rights of avatars are in such spaces, and what provisions are in place to protect human users. Human actors in virtual education environments may engage with non-human avatars operated by artificially intelligent entities. However, there is no legal guidance governing the development and conduct of such entities in their interactions with human users. 
+I investigate how constitutional and other legal protections apply when students and teachers participate in virtual learning environments through avatars. I’m interested in how institutions protect users’ privacy and expression and how they assign responsibility when participants interact with avatars controlled by other people or by AI systems.
+
+### Distributed Intelligence
+
+I’m interested in how groups develop knowledge and make decisions when expertise, information, and computational work are distributed across people and software. Through [Mayday]({{ '/bessarion/' | relative_url }}#mayday), I explore how people and AI systems divide tasks, share context, and check each other’s work, and how those choices shape what a group can learn together.
+
+### Global Strategic Affairs
+
+I’m interested in how states and institutions respond to shifts in power, technological change, and geopolitical competition. I approach contemporary developments through historical context and open-source research, with particular attention to how public information is produced, contested, and interpreted and how analysts weigh conflicting accounts when evidence is incomplete.
 
 ## Collaborations
 

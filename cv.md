@@ -31,7 +31,6 @@ I’m a researcher, analyst, and educator working across information science, hi
 ## Certifications & Credentials
 {: #certifications }
 
-- **AI Enablement Lead** certificate
 - **Microsoft Certified: AI Transformation Leader** · Microsoft · August 2026
 - **Humanities Responsible Conduct of Research** · CITI Program · Level 1 · September 2023
 - **Social and Behavioral Responsible Conduct of Research** · CITI Program · Level 1 · September 2023

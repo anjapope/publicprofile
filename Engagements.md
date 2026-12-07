@@ -7,6 +7,16 @@ My talks, workshops, and public programs explore how technology shapes the way p
 
 ## Conference presentations
 
+### Indiana Library Federation Annual Conference 2026
+
+**Speaking engagement at the IU Luddy Alumni and Student Reception**
+
+**November 9, 2026**
+
+**Indianapolis, IN**
+
+---
+
 ### DePaul Pop Culture Conference
 
 **Paper Presentation**
