@@ -5,7 +5,7 @@ permalink: /bessarion/
 description: Independent research, open-source intelligence, and digital infrastructure, including the Mayday initiative.
 ---
 
-Bessarion Systems brings together my work in independent research, open-source intelligence, and digital infrastructure.
+[Bessarion Systems](https://bessarionsystems.com/) brings together my work in independent research, open-source intelligence, and digital infrastructure.
 
 ## Mayday
 
